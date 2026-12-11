@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "graphcalculator",
+	"version": "${version}",
+	"name": "Graph Calculator",
+	"description": "Adds an interactive scientific and graphing calculator to your chat and screen!",
+	"authors": [
+		"cyndyy"
+	],
+	"contact": {
+		"sources": "https://github.com/cyndyy/graphcalculator"
+	},
+	"license": "MIT",
+	"icon": "assets/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.cyndyy.graphcalculator.GraphCalculator"
+		],
+		"client": [
+			"com.cyndyy.graphcalculator.client.GraphCalculatorClient"
+		]
+	},
+	"mixins": [
+		"graphcalculator.mixins.json",
+		{
+			"config": "graphcalculator.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
